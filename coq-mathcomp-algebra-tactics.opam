@@ -28,11 +28,11 @@ build: [make "-j%{jobs}%" "build"]
 run-test: [make "-j%{jobs}%" "test-suite"]
 install: [make "install"]
 depends: [
-  "coq" {>= "9.0"}
-  "coq-mathcomp-ssreflect" {>= "2.4" & < "2.5~" | = "dev"}
-  "coq-mathcomp-algebra" 
-  "coq-mathcomp-zify" {>= "1.5.0"}
-  "coq-elpi" {>= "2.2.0"}
+  "rocq-core" {>= "9.1"}
+  "rocq-mathcomp-boot" {>= "2.5" | = "dev"}
+  "rocq-mathcomp-algebra" 
+  "rocq-mathcomp-zify" {>= "1.5.0" | = "dev"}
+  "rocq-elpi" {>= "3.4.0"}
 ]
 
 tags: [

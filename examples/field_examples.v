@@ -1,7 +1,8 @@
 (* This file should be tested by loaded from `field_examples_check.v` and     *)
 (* `field_examples_no_check.v`. To edit this file, uncomment `Require         *)
 (* Import`s below: *)
-(* From mathcomp Require Import all_ssreflect ssralg ssrnum ssrint rat. *)
+(* Require Import ssreflect ssrbool ssrfun. *)
+(* From mathcomp Require Import order eqtype ssrnat ssralg ssrnum ssrint rat. *)
 (* From mathcomp.algebra_tactics Require Import ring. *)
 (* Set SsrOldRewriteGoalsOrder.  (* change Set to Unset when porting the file, then remove the line when requiring MathComp >= 2.6 *) *)
 

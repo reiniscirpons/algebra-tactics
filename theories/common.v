@@ -2,7 +2,8 @@ From mathcomp Require all_algebra. (* Remove this line when requiring Rocq > 9.1
 From elpi Require Import elpi.
 From Stdlib Require Import PeanoNat BinNat Zbool QArith.
 From Stdlib.micromega Require Import OrderedRing RingMicromega.
-From mathcomp Require Import all_ssreflect ssralg ssrnum ssrint.
+Require Import ssreflect ssrbool ssrfun.
+From mathcomp Require Import order eqtype ssrnat ssralg ssrnum ssrint.
 From mathcomp.zify Require Import ssrZ zify.
 
 Import Order.TTheory GRing.Theory Num.Theory.
